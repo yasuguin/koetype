@@ -28,7 +28,7 @@ Whisper を利用したローカル音声認識と、Gemini API を利用した�
 
 KoeType は個人が趣味で開発・無償公開しているアプリです。気に入っていただけたら、開発継続の励みになりますのでコーヒー一杯分のご支援をいただけると嬉しいです。
 
-<a href="https://www.buymeacoffee.com/koetype" target="_blank"><img src="https://cdn.buymeacoffee.com/buttons/default-orange.png" alt="Buy Me A Coffee" height="41" width="174"></a>
+<a href="https://www.buymeacoffee.com/yasuguin" target="_blank"><img src="https://cdn.buymeacoffee.com/buttons/default-orange.png" alt="Buy Me A Coffee" height="41" width="174"></a>
 
 ---
 
