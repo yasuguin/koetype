@@ -60,7 +60,7 @@ export function SettingsShell({ defaultTab = "settings" }: { defaultTab?: TabTyp
 
   const handleOpenSupportLink = useCallback(async () => {
     try {
-      await openUrl("https://www.buymeacoffee.com/koetype");
+      await openUrl("https://www.buymeacoffee.com/yasuguin");
     } catch (error: unknown) {
       alert(`リンクを開けませんでした: ${getErrorMessage(error)}`);
     }

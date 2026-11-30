@@ -11,8 +11,8 @@ const CREDIT_LINKS = [
   {
     id: "buymeacoffee",
     label: "KoeTypeを応援する",
-    value: "buymeacoffee.com/koetype",
-    url: "https://www.buymeacoffee.com/koetype",
+    value: "buymeacoffee.com/yasuguin",
+    url: "https://www.buymeacoffee.com/yasuguin",
     icon: <MegaphoneSimpleIcon className="w-4 h-4" weight="bold" />,
   },
   {
