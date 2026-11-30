@@ -1,0 +1,13 @@
+{
+  "$schema": "https://schema.tauri.app/config/2",
+  "bundle": {
+    "resources": [
+      "bin/floating-overlay.app",
+      "bin/floating-overlay",
+      "bin/KoeType Speech Recognizer.app",
+      "bin/speech-recognizer",
+      "resources/bin/whisper-cli",
+      "resources/models/whisper/ggml-large-v3-turbo-q5_0.bin"
+    ]
+  }
+}
