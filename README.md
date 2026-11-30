@@ -44,6 +44,15 @@ KoeType は個人が趣味で開発・無償公開しているアプリです。
 
 **macOS:**
 
+Homebrew で入れる場合:
+
+```sh
+brew trust yasuguin/tap
+brew install --cask yasuguin/tap/koetype
+```
+
+手動で入れる場合:
+
 1. GitHub Releases から最新の `.dmg` をダウンロード
 2. `KoeType.app` を `Applications` に移動
 3. アプリを起動
