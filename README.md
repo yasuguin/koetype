@@ -5,7 +5,7 @@
 
 # KoeType
 
-**声でタイピング** — macOS / Windows 向けの完全無料で使える音声入力アプリ
+**声でタイピング** — macOS / Windows 向けの完全無料で使える音声入力アプリです。
 
 [![Platform: macOS](https://img.shields.io/badge/Platform-macOS-lightgray)](#macos)
 [![Platform: Windows](https://img.shields.io/badge/Platform-Windows-blue)](#windows)
@@ -19,7 +19,7 @@
 語源: 日本語の「声でタイピング」。
 
 macOS / Windows に対応した音声入力アプリです。
-Whisper を利用したローカル音声認識と、Gemini API を利用したクラウド音声認識に対応しており、完全無料で使用することも可能です。
+Whisper を利用したローカル音声認識と、Gemini API を利用したクラウド音声認識に対応しており、完全無料で使用できます。
 開発ストーリーや機能の説明については、こちらに詳しく書きましたので、ぜひご覧ください。
 
 [完全無料の音声入力アプリリリースしてみた。](https://note.com/yasu_dev/n/n6864e3084183)

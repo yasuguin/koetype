@@ -50,7 +50,7 @@ export function ErrorLogView() {
       const entries = await invoke<ErrorLogEntry[]>("get_error_log");
       setLogs(entries);
     } catch (e) {
-      console.error("エラーログ取得失敗:", e);
+      console.error("エラーログ読み込み失敗:", e);
     } finally {
       setIsLoading(false);
     }

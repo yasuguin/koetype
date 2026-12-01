@@ -46,7 +46,7 @@ export function TroubleshootingSection() {
       const next = await invoke<OnboardingStatus>("get_onboarding_status");
       setStatus(next);
     } catch (error: unknown) {
-      alert(`状態の取得失敗: ${getErrorMessage(error)}`);
+      alert(`状態の読み込み失敗: ${getErrorMessage(error)}`);
     } finally {
       setLoading(false);
     }
@@ -126,7 +126,7 @@ export function TroubleshootingSection() {
         } else if (modelMissing) {
           setWhisperMessage("Whisperモデルが見つかりません");
         } else {
-          setWhisperMessage("Whisperの状態確認に失敗しました");
+          setWhisperMessage("Whisperの状態を確認できませんでした");
         }
       }
     } catch (error: unknown) {

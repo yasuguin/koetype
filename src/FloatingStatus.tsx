@@ -112,13 +112,13 @@ function FloatingStatus() {
         const sensitivity = await invoke<number>("get_mic_sensitivity");
         setMicSensitivity(sensitivity);
       } catch (e) {
-        logFrontend(`マイク感度設定取得エラー: ${String(e)}`);
+        logFrontend(`マイク感度設定の読み込みエラー: ${String(e)}`);
       }
       try {
         const scale = await invoke<number>("get_wave_motion_scale");
         setWaveMotionScale(scale);
       } catch (e) {
-        logFrontend(`波の動き設定取得エラー: ${String(e)}`);
+        logFrontend(`波の動き設定の読み込みエラー: ${String(e)}`);
       }
     };
     loadSettings();
@@ -213,7 +213,7 @@ function FloatingStatus() {
       // 追従は行わず、常にメインモニター基準で配置する
       const monitor = (await primaryMonitor()) ?? (await currentMonitor());
       if (!monitor) {
-        console.warn("モニター情報の取得に失敗しました。位置合わせをスキップします。");
+        console.warn("モニター情報を読み込めませんでした。位置合わせをスキップします。");
         return;
       }
       const scaleFactor = monitor.scaleFactor;
