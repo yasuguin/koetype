@@ -1,3 +1,5 @@
+
+
 <!-- @format -->
 
 <div align="center">
@@ -71,6 +73,7 @@ brew install --cask yasuguin/tap/koetype
 
 ```bash
 pnpm install
+pnpm build:sidecar
 pnpm macos:prepare-whisper-bundle
 pnpm macos:rebuild-install
 ```
@@ -442,7 +445,7 @@ KOETYPE_HOME=/path/to/custom koetype
 
 ---
 
-## トラブルシューティング
+## テラブルシューティング
 
 ### 権限関連（macOS）
 
